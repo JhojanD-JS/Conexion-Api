@@ -3,10 +3,12 @@
 <div class="grid">
   <div class="card" *ngFor="let c of characters">
     <img [src]="c.image">
-    <h3>{{ c.name }}</h3>
-    <p>{{ c.species }}</p>
-    <p>{{ c.status }}</p>
-    <p>{{ c.gender }}</p>
-    <p>{{ c.origin.name }}</p>
+    <h3> Nombre:{{ c.name }}</h3>
+    <p>id: {{ c.id}}</p>
+    <p>Especie: {{ c.species }}</p>
+    <p>Estado: {{ c.status }}</p>
+    <p>Genero: {{ c.gender }}</p>
+    <p>Origen: {{ c.origin.name }}</p>
+    <p>Aparicion cantidad de episodios: {{ c.episode.length}}</p>
   </div>
 </div>
